@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: resttemplateserver-hub
-          image: yklee2002/resttemplateserver-hub:243aeea20b9677d01dfba0e9758230d4318a8661
+          image: nublas77/resttemplateserver-hub:latest
           imagePullPolicy: Always
           ports:
             - containerPort: 8080
@@ -40,5 +40,4 @@ spec:
   ports:
     - port: 8080
       targetPort: 8080
-      nodePort: 30101
-
+      nodePort: 30103
