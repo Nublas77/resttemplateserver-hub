@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: resttemplateserver-hub
-          image: nublas77/resttemplateserver-hub:latest
+          image: nublas77/resttemplateserver-hub:728e487a4c3f6865543a3f0dd45fc0431f414488
           imagePullPolicy: Always
           ports:
             - containerPort: 8080
